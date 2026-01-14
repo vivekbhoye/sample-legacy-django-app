@@ -1,7 +1,7 @@
-Django==1.4.2
-gevent==0.13.8
+Django==4.2.26
+gevent==23.9.0
 gocardless==0.1.5
 greenlet==0.4.0
 localtunnel==0.5.1
-requests==0.14.2
+requests==2.32.4
 wsgiref==0.1.2
